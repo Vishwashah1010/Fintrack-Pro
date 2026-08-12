@@ -1,0 +1,6 @@
+{
+  "name": "FinTrack Pro",
+  "description": "Smart personal finance management, budget analytics, expense tracking, and AI financial insights platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
